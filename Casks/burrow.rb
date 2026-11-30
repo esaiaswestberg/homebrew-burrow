@@ -1,6 +1,6 @@
 cask "burrow" do
-  version "1.0.0"
-  sha256 "921f0f3b46b3e1773d0a8b864892022f231f3cc239e4ab7dc3f227c6c2bc910f"
+  version "1.1.0"
+  sha256 "cd6b023df348b19ea8be47149b6a5d14c13648bc3b6e51c3a00818622f9cba96"
 
   url "https://github.com/esaiaswestberg/burrow/releases/download/v#{version}/Burrow-#{version}.dmg"
   name "Burrow"
